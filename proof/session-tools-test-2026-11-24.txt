@@ -63,7 +63,7 @@ Change to <scratch>/settings.json (lines with + are added, nothing is removed):
      ]
    }
 Done. Backup: <scratch>/settings.json.bak-2026-11-24-181355
-Undo: python3 "~/work/business/skool/.claude/worktrees/session-tools-waiting-d34e05/giveaways/jahvis-claude-code-starter/plugins/jah-session-tools/skills/jah-session-setup/scripts/settings_merge.py" --undo-recommended --settings "<scratch>/settings.json"
+Undo: python3 "<starter-repo-copy>/giveaways/jahvis-claude-code-starter/plugins/jah-session-tools/skills/jah-session-setup/scripts/settings_merge.py" --undo-recommended --settings "<scratch>/settings.json"
 
 PASS file is valid JSON after
 PASS earlier keys kept

@@ -8,7 +8,7 @@
     {
       "name": "jah-session-tools",
       "source": "./plugins/jah-session-tools",
-      "description": "Session tools: a one-time setup, a wrap-up skill that saves your work and HANDOFF.md, and a reminder when a session gets heavy."
+      "description": "Session tools: a one-time setup, a wrap-up skill that saves your work and HANDOFF.md, a sidebar sweep that archives only with your yes, and a reminder when a session gets heavy."
     }
   ]
 }

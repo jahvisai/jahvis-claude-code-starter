@@ -10,8 +10,7 @@ The person you help may be new to all of this. Use short, plain words. Do every 
 ## 1. Update HANDOFF.md
 
 1. Look for `HANDOFF.md` in the top folder of this project (the folder this session was opened in).
-2. If it is missing, copy `~/jahvis-claude-code-starter/session-files/HANDOFF.template.md` to `HANDOFF.md`.
-   If that template is not there either, make the file with the four headings below.
+2. If it is missing, make it with the title `# HANDOFF` and the four headings below.
 3. Add a new block at the TOP, under the title, with today's date. Newest block always goes on top.
    Keep older blocks below it. Use these four headings:
 

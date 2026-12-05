@@ -30,7 +30,7 @@ One page. The three team patterns, the model-tier split, the build checklist, an
 
 - **Roughly ten agents per person** is a common rule of thumb, not a Claude Code limit, for where one person's review still holds up. Past that, verification shifts from you to another model.
 - **Ten to twenty agents** is where people who push the limits report their own review turning into skimming. Treat it as a warning, not a target. (Claude Code itself stops you at 20 subagents running at once by default.)
-- **Two to four seats per wave**, each in its own git worktree, is the honest ceiling for a solo operator with no dedicated reviewer.
+- **Two to four seats per wave**, each in its own git worktree, is the honest ceiling for a solo operator with no dedicated reviewer. Worktree safety: list .env in .worktreeinclude so each worktree gets it. If the app cannot make the worktree, it works in your project folder on the current branch, so check the branch first. Commit and push before you archive or delete a session. Run git pull first, because worktree sessions no longer refresh your local base branch. In Auto mode a session Claude started can start more sessions, up to 10 per message you type and 5 at once.
 - **Waves run one after another.** Only seats inside the same wave, on separate files, run at the same time.
 
 ## Common Mistakes

@@ -51,8 +51,7 @@ The file is `~/.claude/CLAUDE.md` (on Windows: `%USERPROFILE%\.claude\CLAUDE.md`
 
 If the project folder already has a `HANDOFF.md`, leave it alone.
 Otherwise:
-- If `~/jahvis-claude-code-starter/session-files/HANDOFF.template.md` exists, copy it to `HANDOFF.md` in the project folder.
-- If not, make `HANDOFF.md` with the title `# HANDOFF` and the four headings the jah-wrap skill uses:
+- Make `HANDOFF.md` with the title `# HANDOFF` and the four headings the jah-wrap skill uses:
   `### Current state`, `### What is done`, `### What is next`, `### Gotchas and open questions`.
   (The `## Waiting on you` list is added by jah-wrap only when a question is open.)
 

@@ -13,7 +13,7 @@ it.
 | Command | What it actually does | What it costs |
 |---|---|---|
 | `/compact` | Summarizes the current session into a shorter version and keeps going in the same conversation | Carries a summary of everything so far, plus your CLAUDE.md and the files it changed most recently, so a session you keep compacting keeps dragging old work along |
-| `/clear` | Starts a new, empty conversation (the old one is saved, and `/resume` can reopen it) | The new session knows nothing that wasn't written down somewhere durable (a file, a commit, a HANDOFF.md), but you're back at the cheapest possible starting point |
+| `/clear` | Starts a new, empty conversation (the old one is saved, and `/resume` can reopen it) | The new session knows nothing that wasn't written down somewhere durable (a file, a commit, a HANDOFF.md). Write the HANDOFF.md before you delete a session: deleting removes its transcript, so claude --resume cannot reopen it. For a side question in the Desktop app, use /btw to open a side chat so the main session stays clean. You're back at the cheapest possible starting point |
 
 ## The rule of thumb
 
