@@ -1,6 +1,6 @@
 {
   "name": "jah-content-os",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Five skills for the JAHVIS content folder: set it up by interview, check it, pick ideas, write a script and review the week. Needs the free content folder from github.com/jahvisai/jahvis-content-os-starter.",
   "author": {
     "name": "JAHVIS AI"
