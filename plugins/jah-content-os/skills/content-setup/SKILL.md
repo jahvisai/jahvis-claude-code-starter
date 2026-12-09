@@ -53,7 +53,7 @@ How to save:
 - **The 1 thing I ask people to do,** in `my-rules.md`: use how people buy, from question 3, and tell the owner what you wrote.
 - **Private details:** do not save a customer's name, phone or address unless the owner says yes.
 
-Leave `brand/proof.md` alone, and do not ask about it. The owner fills it later.
+Leave `brand/proof.md` and `brand/instagram-profile.md` alone, and do not ask about them. The owner fills them later.
 
 ## At the end
 

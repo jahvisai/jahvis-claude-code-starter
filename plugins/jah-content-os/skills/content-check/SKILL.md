@@ -22,7 +22,7 @@ If this folder has no `brand/` and no `pipeline/`, stop. Say: "Open your `conten
 | 7 | Keys | No file holds what looks like a password, key or token. Search the text files, but never open a `.env` file |
 
 `pipeline/TEMPLATE/` is a blank form. Skip it. Empty folders are fine in a new setup. So is an empty table: write "nothing to check yet", not "passes".
-A TO DO in `brand/proof.md` can wait. Scripts work without it.
+A TO DO in `brand/proof.md` can wait. Scripts work without it. `brand/instagram-profile.md` is not part of check 1: a TO DO there is OK.
 
 For check 7, run this from the `content` folder, with no changes (an edited version can need an extra approval). It prints file names only, never the key:
 
