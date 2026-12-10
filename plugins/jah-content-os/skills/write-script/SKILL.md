@@ -9,11 +9,12 @@ If this folder has no `brand/` and no `pipeline/`, stop. Say: "Open your `conten
 
 ## Read first
 
-`my-rules.md`, `brand/voice.md`, `brand/audience.md`, `brand/offer.md`, `brand/proof.md`, `brand/pillars.md`, `research/learnings.md`, and the idea's row in `research/ideas.md`.
+`my-rules.md`, `brand/voice.md`, `brand/audience.md`, `brand/offer.md`, `brand/proof.md`, `brand/pillars.md`, `brand/funnel.md`, `research/learnings.md`, and the idea's row in `research/ideas.md`.
 
 - Audience, offer or pillar names say TO DO: stop and offer to finish the setup.
 - Voice has no samples: go on, and tell the owner the script will sound less like them.
 - The owner wants to change a script that has a folder: edit that `script.md`. Do not copy TEMPLATE or write new opening lines unless they ask. Then do the check below.
+- The idea has no Stage: pick it with the 3 questions in `brand/funnel.md`, tell the owner, and add it to the row.
 - "My top idea" means the first row with Status `idea`.
 - The idea is not on the board yet: add it first, with its pillar.
 
@@ -38,11 +39,11 @@ Show the 3 lines. Say which you would use and why. Ask: "1, 2 or 3?" Wait. If th
    - the opening line
    - why it happens, in 1 or 2 lines
    - what to do, in 1 to 3 steps the viewer can use today
-   - 1 ask (the 1 thing the viewer should do), from `my-rules.md`
+   - 1 ask (the 1 thing the viewer should do). It must match the stage: TOFU has none or a soft one (follow, or send it to a friend), MOFU is a comment keyword for a free resource that matches the topic, BOFU is direct (book, join, message me). Use the wording and offer from `my-rules.md` and `brand/offer.md`
 3. Put 1 short line in each "Say this" row. In "Show this", write what the camera sees. Choose shots the owner can film with a phone.
 4. Write the caption: 1 to 3 short lines and the same ask.
 5. Under "Where each fact comes from", list each price, number, result and claim about the business with its file. Write "general advice" for common knowledge. If health, safety, money or law is involved, tell the owner to check the advice before filming.
-6. Fill `job.md`. Replace each TO DO.
+6. Fill `job.md`, with the Stage line. Replace each TO DO.
 
 ## Check it before you show it
 
@@ -51,7 +52,7 @@ Fix each "no", then check again:
 - Is each price and result in the brand files?
 - Does it follow each rule in `brand/voice.md` and `my-rules.md`, with no word the owner never says?
 - Did you count the spoken words, and is the number in `script.md` right? Divide by 2.5 to get the seconds.
-- Is there 1 ask, and not 2?
+- Is there 1 ask, and not 2? Does it match the idea's stage in `brand/funnel.md`? A MOFU script names a free resource that exists. A BOFU script answers a real doubt and never claims a result the brand files lack.
 - Does the script answer the opening line?
 - Is each step a real action that helps with that problem? Cut advice that the customer would find odd or useless.
 - Does each line follow from the line before it?
